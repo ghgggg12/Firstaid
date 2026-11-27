@@ -1,0 +1,82 @@
+.MuiAppBar-root.Navigation{
+    display: flex;
+    top: 0; 
+    z-index: 20;
+    width: 100%;
+    height: 68px;
+    padding: 12px 0;
+    background-color: white;
+    box-shadow: 0 0 10px 0 rgba(0, 0, 0, 0.2)
+}
+.Navigation__main{
+    max-width: 1250px;
+    margin: var(--auto-margin);
+    column-gap: 242px;
+}
+.Navigation__logo{
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    column-gap: 10px;
+    width: 510px;
+    text-decoration: none;
+}
+.Navigation__logo svg{
+    height: 40px;
+    width: 40px;
+    color: red;
+}
+.Navigation__logo path{
+    color: white;
+}
+.Navigation__text{
+    font-family: var(--deafult-font);
+    font-weight: 500;
+    font-size: 16px;
+    color: #0B1B3B;
+}
+.Navigation__buttons{
+    flex: 1;
+    justify-content: center;
+    gap: 16px;
+}
+.MuiButton-root.Navigation__text--buttons{
+    font-family: var(--deafult-font);
+    font-weight: 500;
+    color: #314158;
+    font-size: 16px;
+    letter-spacing: 0px;
+
+    &:hover{
+        color: var(--chart-2);
+        transition: color 0.3s ease;
+    }
+}
+.MuiButton-root.Navigation__text--buttons.active{
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 8px;
+    color: var(--chart-2);
+    transition: color 0.3s ease;
+}
+.MuiButton-root.Navigation__text--buttons:hover{
+    background-color: transparent;
+    box-shadow: none;
+}
+.MuiButton-root.Navigation__text--buttons .MuiTouchRipple-root{
+    opacity: 0;
+}
+.Navigation__button--other{
+    display: flex;
+    width: 420px;
+    height: 80%;
+    align-self: center;
+}
+.MuiButton-root.Navigation__button{
+    background-color: #ff1726;
+    border-radius: 12px;
+    font-family: var(--deafult-font);
+    font-weight: 400;
+    font-size: 12px;
+    text-transform: none;
+}

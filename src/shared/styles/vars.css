@@ -1,0 +1,14 @@
+:root{
+    /*Fonts*/
+    --deafult-font: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    
+    /*Colors*/
+    --background: #ffffff;
+    --chart-1: #e93e3e;
+    --chart-2: #fc1515;
+    --chart-3: #0f172b;
+
+    /*auto Center*/
+    --auto-margin: 0 auto;
+    --auto-width: 1260px;
+}

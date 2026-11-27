@@ -1,0 +1,98 @@
+.About{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    max-width: 1250px;
+    margin: var(--auto-margin);
+    height: 500px;
+    justify-content: center;
+    margin-bottom: 80px;
+}
+.About__main{
+    display: flex;
+    width: 460px;
+    flex-direction: column;
+    gap: 10px;
+}
+.About__header{
+    font-family: var(--deafult-font);
+    font-weight: 700;
+    font-size: 42px;
+    color: var(--chart-3);
+    line-height: 50px;
+}
+.About__about{
+    font-family: var(--deafult-font);
+    font-weight: 300;
+    font-size: 16px;
+    color: #62748e;
+    margin-bottom: 40px;
+}
+.MuiButton-root.About__button{
+    background-color: #ff1726;
+    border-radius: 8px;
+    font-family: var(--deafult-font);
+    font-weight: 600;
+    font-size: 16px;
+    text-transform: none;
+    width: 130px;
+}
+.About__extra{
+    display: flex;
+    position: absolute;
+    bottom: 0px;
+    font-family: var(--deafult-font);
+    font-weight: 300;
+    font-size: 14px;
+    color: #62748e;
+}
+.About__images{
+    position: absolute;
+    right: -20px;
+    bottom: 0;
+    width: 720px;
+    height: 500px;
+    z-index: 1;
+    pointer-events: none;
+    background: radial-gradient( ellipse at 65% 65%, rgba(210, 229, 255, 0.8) 0%, rgba(230, 241, 255, 0.5) 45%, transparent 75% );
+    border-radius: 50%;
+}
+.About__doctor{
+    height: 455px;
+    width: auto;
+    position: absolute;
+    right: 15px;
+    bottom: 0;
+    z-index: 4;
+}
+.About__cpr {
+    width: 370px;
+    position: absolute;
+    left: 0;
+    bottom: 20px;
+    z-index: 2;
+    opacity: 0.9;
+}
+.About__cross{
+    width: 95px;
+    position: absolute;
+    left: 200px;
+    top: 195px;
+    z-index: 1;
+    opacity: 0.65;
+}
+.About__heart{
+    width: 85px;
+    position: absolute;
+    right: 290px;
+    top: 100px;
+    z-index: 1;
+    opacity: 0.65;
+}
+.About__dots{
+    position: absolute;
+    right: 520px;
+    top: 320px;
+    z-index: 1;
+    opacity: 0.6;
+}

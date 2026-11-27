@@ -1,0 +1,36 @@
+.Directions{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    max-width: 1250px;
+    margin: var(--auto-margin);
+    justify-content: center;
+    gap: 35px;
+}
+.Directions__main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.Directions__header{
+    font-family: var(--deafult-font);
+    font-weight: 700;
+    font-size: 42px;
+    color: var(--chart-3);
+    line-height: 50px;
+}
+.Directions__about{
+    font-family: var(--deafult-font);
+    font-weight: 400;
+    font-size: 20px;
+    color: #62748e;
+    text-align: center;
+    width: 540px;
+}
+.Directions__cards{
+    gap: 80px;
+    justify-content: center;
+    display: flex;
+    flex-wrap: wrap;
+}

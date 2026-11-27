@@ -1,0 +1,63 @@
+.Card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 1px solid #62748e42;
+    width: 300px;
+    height: 420px;
+    border-radius: 16px;
+    padding: 24px;
+    gap: 12px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+    &:hover {
+        box-shadow: 0 10px 24px rgba(98, 116, 142, 0.507);
+        transform: translateY(-4px);
+        cursor: pointer;
+    }
+}
+.Card__icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #ff8c8c8e;
+    border-radius: 10px;
+    width: 50px;
+    height: 50px;
+}
+.Card__icon img{
+    width: 42px;
+    height: auto;
+}
+.Card__content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+.Card__header{
+    font-family: var(--deafult-font);
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--chart-3);
+}
+.Card__description{
+    font-family: var(--deafult-font);
+    font-weight: 400;
+    font-size: 14px;
+    width: 230px;
+    text-align: center;
+    color: #3a4453;
+}
+.Card__image {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+.MuiButton-root.Card__button{
+    width: 100%;
+    border-radius: 24px;
+    text-transform: none;
+    color: red;
+    border-color: red;
+}
