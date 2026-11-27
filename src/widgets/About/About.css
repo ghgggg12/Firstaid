@@ -29,13 +29,13 @@
     margin-bottom: 40px;
 }
 .MuiButton-root.About__button{
-    background-color: #ff1726;
-    border-radius: 8px;
+    background-image: linear-gradient(135deg, #ff1726 0%, #ec0e1d 50%, #fa011e 100%);
+    border-radius: 14px;
     font-family: var(--deafult-font);
     font-weight: 600;
     font-size: 16px;
     text-transform: none;
-    width: 130px;
+    width: 150px;
 }
 .About__extra{
     display: flex;

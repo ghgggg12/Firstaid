@@ -1,0 +1,52 @@
+.FinalMain{
+    display: flex;
+    position: relative;
+    max-width: 850px;
+    height: 350px;
+    margin: var(--auto-margin);
+    overflow: hidden;
+}
+.FinalMain__main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    z-index: 2;
+    gap: 10px;
+}
+.FinalMain__header{
+    font-family: var(--deafult-font);
+    font-weight: 700;
+    font-size: 42px;
+    color: var(--chart-3);
+    line-height: 50px;
+    text-align: left;
+    width: 320px;
+    line-height: 40px;
+}
+.FinalMain__about{
+    font-family: var(--deafult-font);
+    font-weight: 500;
+    font-size: 24px;
+    color: #62748e;
+    text-align: left;
+    width: 280px;
+}
+.FinalMain__main svg{
+    position: absolute;
+    height: 50px;
+    left: -2px;
+    bottom: 40px;
+    width: 320px;
+    color: #ff000070;
+}
+.FinalMain__image{
+    position: absolute;
+    right: -70px;
+    bottom: -50px;
+    z-index: 1;
+}
+.FinalMain__img{
+    height: 440px;
+    opacity: 0.8;
+}

@@ -1,7 +1,7 @@
 import './Directions.css';
 import { Card } from '@shared/ui/card/card';
-import heartIcon from '@shared/assets/svg/icons/icon-heart.svg';
-import cprIcon from '@shared/assets/images/icons/cpr.png';
+import heartIcon from '@shared/assets/svg/icons/icon-bleeding.svg';
+import cprIcon from '@shared/assets/images/icons/bleeding.png';
 import menIcon from '@shared/assets/svg/icons/icon-choking.svg';
 import chokingIcon from '@shared/assets/images/icons/choking.png';
 import injuriesIcon from '@shared/assets/svg/icons/icon-injuries.svg';
@@ -19,7 +19,7 @@ export const Directions = () => {
         <div className='Directions__cards'>
             <Card
                 icon={heartIcon}
-                header='Реанимация' description='Освойте основные алгоритмы первой помощи.'
+                header='Кровотечение' description='Освойте основные алгоритмы первой помощи.'
                 image={cprIcon}
                 button='Начать тренировку ➔' to='/' />
             <Card
