@@ -37,3 +37,20 @@ export const PulseLine: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
         <path d="M12 62 H250 L285 62 L315 42 L345 82 L380 12 L420 108 L458 62 H888" fill="none" stroke="#FF1726" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"/>
     </svg>
 );
+export const ClockIcon: React.FC<React.SVGProps<SVGSVGElement>> = (props) => (
+    <svg {... props}
+        xmlns="http://www.w3.org/2000/svg"
+        width="24"
+        height="24"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="2"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+    >
+        <circle cx="12" cy="12" r="10" />
+        <polyline points="12 6 12 12 16 14" />
+    </svg>
+
+);

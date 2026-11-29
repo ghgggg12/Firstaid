@@ -89,7 +89,7 @@
     height: 59px;
     width: 64px;
     margin-left: 20px;
-    background-color: #e2f1fd;
+    background-color: var(--chart-4);
     border-radius: 20px;
 }
 .AboutProject__img--container{
