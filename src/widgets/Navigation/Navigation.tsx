@@ -13,7 +13,7 @@ export const Navigation = () => {
         { id: 'home', label: 'Главная', to: '/' },
         { id: 'quests', label: 'Задания', to: '/quests' },
         { id: 'contact', label: 'Контакты', to: '/contact' },
-        { id: 'about', label: 'О нас', to: '/about' }
+        { id: 'about', label: 'О проекте', to: '/about' }
     ];
 
   return (

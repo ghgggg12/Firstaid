@@ -44,17 +44,17 @@ export const Footer = () => {
                     <h1 className='Footer__headers'>Навигация</h1>
                     <Flex flexDirection='column' className='Footer__texts--links'>
                         <Link to='/' className='Footer__text--link'>Главная</Link>
-                        <Link to='/quests' className='Footer__text--link'>Все задания</Link>
                         <Link to='/contact' className='Footer__text--link'>Контакты</Link>
-                        <Link to='/about' className='Footer__text--link'>О нас</Link>
+                        <Link to='/about' className='Footer__text--link'>О проекте</Link>
+                        <Link to='/quests' className='Footer__text--link'>Все задания</Link>
                     </Flex>
                 </section>
                 <section className='Footer__help Footer__section'>
                     <h1 className='Footer__headers'>Помощь</h1>
                     <Flex flexDirection='column' className='Footer__texts--links'>
                         <Link to='/' className='Footer__text--link'>Помощь</Link>
-                        <Link to='/' className='Footer__text--link'>Задать вопрос</Link>
                         <Link to='/' className='Footer__text--link'>Документация</Link>
+                        <Link to='/' className='Footer__text--link'>Задать вопрос</Link>
                         <Link to='/' className='Footer__text--link'>Часто задаваемые вопросы</Link>
                     </Flex>
                 </section>

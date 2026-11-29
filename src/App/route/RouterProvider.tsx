@@ -1,6 +1,7 @@
 import { createBrowserRouter } from 'react-router'
 import { LayoutMain } from '@App/layouts/HeaderLayout'
-import { Main } from '@App/Main/Main'
+import { Main } from '@App/sections/Main/Main'
+import { Project } from '@App/sections/Project/Project'
 import { Air } from '@widgets/Air/Air'
 
 export const Routes = createBrowserRouter(
@@ -23,7 +24,7 @@ export const Routes = createBrowserRouter(
         },
         {
           path: 'about',
-          element: <Air />,
+          element: <Project />,
         },
         {
           path: 'login',

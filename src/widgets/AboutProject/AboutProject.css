@@ -1,0 +1,109 @@
+.AboutProject{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    max-width: 1250px;
+    margin: var(--auto-margin);
+    height: 550px;
+    justify-content: center;
+    overflow: hidden;
+}
+.AboutProject__image{
+    position: absolute;
+    right: 0;
+    top: 0px;
+    z-index: 0;
+}
+.AboutProject__main{
+    display: flex;
+    flex-direction: column;
+    z-index: 1;
+    margin-bottom: 70px;
+}
+.AboutProject__header{
+    font-family: var(--deafult-font);
+    font-weight: 900;
+    font-size: 52px;
+    color: var(--chart-3);
+    margin-bottom: 40px;
+}
+.AboutProject__header span{
+    text-decoration: underline;
+    color: #ff00009f;
+}
+.AboutProject__about{
+    font-family: var(--deafult-font);
+    font-weight: 400;
+    font-size: 16px;
+    color: #475568;
+    width: 335px;
+    margin-bottom: 20px;
+}
+.AboutProject__extra{
+    font-family: var(--deafult-font);
+    font-weight: 400;
+    font-size: 16px;
+    color: #475568;
+    width: 400px;
+}
+.AboutProject__about span, .AboutProject__extra span{
+    color: #0f1216;
+}
+.AboutProject__content{
+    display: flex;
+    flex-direction: row;
+    width: max-content;
+    gap: 0;
+    align-self: flex-start;
+    animation: moveLeft 45s linear infinite;
+    will-change: transform;
+}
+.AboutProject__group{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 50px;
+    padding-right: 50px;
+    flex-shrink: 0;
+}
+.AboutProject__containers{
+    display: flex;
+    flex-direction: column;
+    width: 130px;
+    flex-shrink: 0;
+}
+@keyframes moveLeft{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-50%);
+    }
+}
+@media (prefers-reduced-motion: reduce){
+    .AboutProject__content {
+        animation: none;
+    }
+}
+.AboutProject__img--container{
+    height: 59px;
+    width: 64px;
+    margin-left: 20px;
+    background-color: #e2f1fd;
+    border-radius: 20px;
+}
+.AboutProject__img--container{
+    height: 48px;
+}
+.AboutProject__header--container{
+    font-family: var(--deafult-font);
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--chart-3);
+}
+.AboutProject__about--container{
+    font-family: var(--deafult-font);
+    font-weight: 400;
+    font-size: 12px;
+    color: #475568;
+}
