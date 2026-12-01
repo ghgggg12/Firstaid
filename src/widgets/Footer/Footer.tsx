@@ -52,9 +52,9 @@ export const Footer = () => {
                 <section className='Footer__help Footer__section'>
                     <h1 className='Footer__headers'>Помощь</h1>
                     <Flex flexDirection='column' className='Footer__texts--links'>
-                        <Link to='/' className='Footer__text--link'>Помощь</Link>
-                        <Link to='/' className='Footer__text--link'>Документация</Link>
-                        <Link to='/' className='Footer__text--link'>Задать вопрос</Link>
+                        <Link to='/contact' className='Footer__text--link'>Помощь</Link>
+                        <Link to='/contact' className='Footer__text--link'>Задать вопрос</Link>
+                        <Link to='/documentation' className='Footer__text--link'>Документация</Link>
                         <Link to='/' className='Footer__text--link'>Часто задаваемые вопросы</Link>
                     </Flex>
                 </section>

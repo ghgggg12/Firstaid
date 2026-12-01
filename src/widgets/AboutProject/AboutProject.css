@@ -29,7 +29,7 @@
 }
 .AboutProject__header span{
     text-decoration: underline;
-    color: #ff00009f;
+    color: var(--chart-5);
 }
 .AboutProject__about{
     font-family: var(--deafult-font);

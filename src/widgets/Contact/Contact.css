@@ -23,7 +23,7 @@
     font-size: 52px;
     font-weight: 800;
     line-height: 1.15;
-    color: #0b1b3b;
+    color: var(--chart-3);
     width: 450px;
     margin-bottom: 25px;
 }
@@ -150,7 +150,7 @@
     font-family: var(--deafult-font);
     font-size: 32px;
     font-weight: 900;
-    color: #0b1b3b;
+    color: var(--chart-3);
 }
 .Contact__form label{
     font-family: var(--deafult-font);

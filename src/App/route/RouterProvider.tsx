@@ -3,6 +3,8 @@ import { LayoutMain } from '@App/layouts/HeaderLayout';
 import { Main } from '@App/sections/Main/Main';
 import { Project } from '@App/sections/Project/Project';
 import { Contacts } from '@App/sections/Contacts/Contacts';
+import { DocumentationProject } from '@App/sections/DocumentationProject/DocumentationProject';
+import { Error } from '@widgets/Error/index';
 import { Air } from '@widgets/Air/Air';
 
 export const Routes = createBrowserRouter(
@@ -36,8 +38,12 @@ export const Routes = createBrowserRouter(
           element: <Air />,
         },
         {
+          path: 'documentation',
+          element: <DocumentationProject />,
+        },
+        {
           path: '*',
-          element: <Air />,
+          element: <Error />,
         },
       ],
     },
