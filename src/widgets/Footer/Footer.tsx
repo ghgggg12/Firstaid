@@ -55,7 +55,7 @@ export const Footer = () => {
                         <Link to='/contact' className='Footer__text--link'>Помощь</Link>
                         <Link to='/contact' className='Footer__text--link'>Задать вопрос</Link>
                         <Link to='/documentation' className='Footer__text--link'>Документация</Link>
-                        <Link to='/' className='Footer__text--link'>Часто задаваемые вопросы</Link>
+                        <Link to='/faq' className='Footer__text--link'>Часто задаваемые вопросы</Link>
                     </Flex>
                 </section>
                 <section className='Footer__newsletter Footer__section'>

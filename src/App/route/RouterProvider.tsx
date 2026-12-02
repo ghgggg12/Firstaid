@@ -4,6 +4,8 @@ import { Main } from '@App/sections/Main/Main';
 import { Project } from '@App/sections/Project/Project';
 import { Contacts } from '@App/sections/Contacts/Contacts';
 import { DocumentationProject } from '@App/sections/DocumentationProject/DocumentationProject';
+import { Faq } from '@widgets/Faq/index';
+import { Quests } from '@widgets/Quests/index';
 import { Error } from '@widgets/Error/index';
 import { Air } from '@widgets/Air/Air';
 
@@ -19,7 +21,7 @@ export const Routes = createBrowserRouter(
         },
         {
           path: 'quests',
-          element: <Air />,
+          element: <Quests />,
         },
         {
           path: 'contact',
@@ -40,6 +42,10 @@ export const Routes = createBrowserRouter(
         {
           path: 'documentation',
           element: <DocumentationProject />,
+        },
+        {
+          path: 'faq',
+          element: <Faq/>,
         },
         {
           path: '*',
