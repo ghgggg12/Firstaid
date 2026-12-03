@@ -9,6 +9,8 @@ import { Quests } from '@widgets/Quests/index';
 import { Error } from '@widgets/Error/index';
 import { Air } from '@widgets/Air/Air';
 
+import { QuestPage } from '@shared/ui/quests/pages/QuestPage';
+
 export const Routes = createBrowserRouter(
   [
     {
@@ -26,6 +28,10 @@ export const Routes = createBrowserRouter(
         {
           path: 'contact',
           element: <Contacts />,
+        },
+        {
+          path: 'quests/:questId',
+          element: <QuestPage />,
         },
         {
           path: 'about',
