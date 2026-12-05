@@ -24,6 +24,21 @@ import biteIcon from '@shared/assets/svg/icons/bites-icon.svg';
 import biteImage from '@shared/assets/images/icons/bites.png';
 import electricIcon from '@shared/assets/svg/icons/electric-shock-icon.svg';
 import electricImage from '@shared/assets/images/icons/electric-shock.png';
+import bloodIcon from '@shared/assets/svg/icons/icon-blood.svg';
+import noseImage from '@shared/assets/images/icons/nosebleed.png';
+import seizureIcon from '@shared/assets/svg/icons/icon-seizure.svg';
+import seizureImage from '@shared/assets/images/icons/seizure.png';
+import allergyIcon from '@shared/assets/svg/icons/icon-allergy.svg';
+import allergyImage from '@shared/assets/images/icons/allergy.png';
+import eyeIcon from '@shared/assets/svg/icons/icon-foreign-body-eye.svg';
+import eyeImage from '@shared/assets/images/icons/foreign-body-eye.png';
+import woundImage from '@shared/assets/images/icons/foreign-body-wound.png';
+import airwayImage from '@shared/assets/images/icons/foreign-body-airway.png';
+import chestPainIcon from '@shared/assets/svg/icons/icon-chest-pain.svg';
+import chestPainImage from '@shared/assets/images/icons/chest-pain.png';
+import strokeImage from '@shared/assets/images/icons/stroke.png';
+import diabetesIcon from '@shared/assets/svg/icons/icon-diabetes.svg';
+import diabetesImage from '@shared/assets/images/icons/diabetes.png';
 import './Quests.css';
 
 const quests = [
@@ -122,6 +137,78 @@ const quests = [
     icon: electricIcon,
     image: electricImage,
     to: '/quests/electric-shock',
+  },
+  {
+    id: 13,
+    header: 'Кровь из носа',
+    description: 'Разберитесь, как помочь при носовом кровотечении.',
+    icon: bloodIcon,
+    image: noseImage,
+    to: '/quests/nosebleed',
+  },
+  {
+    id: 14,
+    header: 'Судороги',
+    description: 'Научитесь распознавать судорожный приступ.',
+    icon: seizureIcon,
+    image: seizureImage,
+    to: '/quests/seizure',
+  },
+  {
+    id: 15,
+    header: 'Аллергия',
+    description: 'Узнайте, как распознать опасную аллергическую реакцию.',
+    icon: allergyIcon,
+    image: allergyImage,
+    to: '/quests/allergy',
+  },
+  {
+    id: 16,
+    header: 'Глазу',
+    description: 'Что делать, если в глаз попала пыль или посторонний предмет.',
+    icon: eyeIcon,
+    image: eyeImage,
+    to: '/quests/foreign-body-eye',
+  },
+  {
+    id: 17,
+    header: 'Рана',
+    description: 'Что делать, если в ране находится посторонний предмет.',
+    icon: bloodIcon,
+    image: woundImage,
+    to: '/quests/foreign-body-wound',
+  },
+  {
+    id: 18,
+    header: 'Дыхательные пути',
+    description: 'Научитесь распознавать признаки удушья.',
+    icon: menIcon,
+    image: airwayImage,
+    to: '/quests/foreign-body-airway',
+  },
+  {
+    id: 19,
+    header: 'Боль в груди',
+    description: 'Научитесь распознавать тревожные признаки.',
+    icon: chestPainIcon,
+    image: chestPainImage,
+    to: '/quests/chest-pain',
+  },
+  {
+    id: 20,
+    header: 'Инсульт',
+    description: 'Узнайте, как распознать возможные признаки инсульта.',
+    icon: heartIcon,
+    image: strokeImage,
+    to: '/quests/stroke',
+  },
+  {
+    id: 21,
+    header: 'Сахарный диабет',
+    description: 'Узнайте, как распознать резкое ухудшение состояния при диабете.',
+    icon: diabetesIcon,
+    image: diabetesImage,
+    to: '/quests/diabetes',
   },
 ];
 
