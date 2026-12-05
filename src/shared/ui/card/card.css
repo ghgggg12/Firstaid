@@ -40,6 +40,7 @@
     font-weight: 700;
     font-size: 24px;
     color: var(--chart-3);
+    text-align: center;
 }
 .Card__description{
     font-family: var(--deafult-font);

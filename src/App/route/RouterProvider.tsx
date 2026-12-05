@@ -8,8 +8,9 @@ import { Faq } from '@widgets/Faq/index';
 import { Quests } from '@widgets/Quests/index';
 import { Error } from '@widgets/Error/index';
 import { Air } from '@widgets/Air/Air';
-
 import { QuestPage } from '@shared/ui/quests/pages/QuestPage';
+import { MaterialsPage } from '@shared/ui/materials/pages/MaterialsPage.tsx';
+import { MaterialDetailPage } from '@shared/ui/materials/pages/MaterialDetailPage';
 
 export const Routes = createBrowserRouter(
   [
@@ -26,12 +27,20 @@ export const Routes = createBrowserRouter(
           element: <Quests />,
         },
         {
-          path: 'contact',
-          element: <Contacts />,
-        },
-        {
           path: 'quests/:questId',
           element: <QuestPage />,
+        },
+        {
+          path: 'material',
+          element: <MaterialsPage />,
+        },
+        {
+          path: 'material/:materialId',
+          element: <MaterialDetailPage />,
+        },
+        {
+          path: 'contact',
+          element: <Contacts />,
         },
         {
           path: 'about',
@@ -42,16 +51,12 @@ export const Routes = createBrowserRouter(
           element: <Air />,
         },
         {
-          path: 'material',
-          element: <Air />,
-        },
-        {
           path: 'documentation',
           element: <DocumentationProject />,
         },
         {
           path: 'faq',
-          element: <Faq/>,
+          element: <Faq />,
         },
         {
           path: '*',
@@ -63,4 +68,4 @@ export const Routes = createBrowserRouter(
   {
     basename: '/Firstaid/',
   }
-)
+);
