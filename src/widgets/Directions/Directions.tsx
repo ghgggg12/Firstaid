@@ -21,17 +21,17 @@ export const Directions = () => {
                 icon={bleedingIcon}
                 header='Кровотечение' description='Освойте основные алгоритмы первой помощи.'
                 image={bleedIcon}
-                button='Начать тренировку ➔' to='/' />
+                button='Начать тренировку ➔' to='/quests' />
             <Card
                 icon={menIcon}
                 header='Удушье' description='Освойте основные алгоритмы первой помощи.'
                 image={chokingIcon}
-                button='Начать тренировку ➔' to='/' />
+                button='Начать тренировку ➔' to='/quests' />
             <Card
                 icon={injuriesIcon}
                 header='Травма' description='Освойте основные алгоритмы первой помощи.'
                 image={lagIcon}
-                button='Начать тренировку ➔' to='/' />
+                button='Начать тренировку ➔' to='/quests' />
         </div>
     </section>
   );
