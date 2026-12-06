@@ -185,3 +185,174 @@
     margin-top: 10px;
     background-image: var(--grad-1);
 }
+
+/*Adaptation*/
+@media (max-width: 1000px){
+    .Contact{
+        max-width: 800px;
+        padding: 30px 25px;
+        flex-direction: column;
+        gap: 35px;
+        box-sizing: border-box;
+    }
+    .Contact__container{
+        width: 100%;
+    }
+    .Contact__header{
+        width: 100%;
+        max-width: 500px;
+        font-size: 44px;
+        margin-bottom: 18px;
+    }
+    .Contact__about{
+        max-width: 500px;
+        font-size: 16px;
+    }
+    .Contact__info{
+        width: 100%;
+        max-width: 600px;
+        box-sizing: border-box;
+    }
+    .Contact__form{
+        width: 100%;
+        max-width: 600px;
+        height: auto;
+        min-height: 400px;
+        align-self: flex-start;
+        box-sizing: border-box;
+    }
+    .Contact__image{
+        right: -80px;
+        top: -70px;
+        opacity: 0.5;
+    }
+}
+@media (max-width: 600px){
+    .Contact{
+        padding: 25px 20px;
+        gap: 30px;
+        margin-bottom: 20px;
+    }
+    .Contact__main{
+        margin-bottom: 15px;
+    }
+    .Contact__header{
+        font-size: 34px;
+        line-height: 1.15;
+        margin-bottom: 15px;
+    }
+    .Contact__about{
+        font-size: 14px;
+        line-height: 1.6;
+    }
+    .Contact__info{
+        padding: 22px 18px;
+        gap: 18px;
+        border-radius: 14px;
+    }
+    .Contact__email{
+        align-items: center;
+    }
+    .Contact__image--mail{
+        width: 48px;
+        height: 48px;
+        flex-shrink: 0;
+        border-radius: 13px;
+    }
+    .Contact__image--mail img{
+        width: 32px;
+        height: 26px;
+        object-fit: contain;
+    }
+    .Contact__mail{
+        margin-left: 12px;
+        min-width: 0;
+    }
+    .Contact__mail p{
+        font-size: 14px;
+        overflow-wrap: anywhere;
+    }
+    .Contact__social p{
+        font-size: 15px;
+    }
+    .Contact__buttons--icons{
+        gap: 12px;
+    }
+    .Contact__button--social{
+        width: 48px;
+        height: 48px;
+        border-radius: 13px;
+    }
+    .Contact__button--social img{
+        height: 22px;
+    }
+    .Contact__extra--info{
+        font-size: 12px;
+        line-height: 18px;
+    }
+    .Contact__extra--text{
+        align-items: flex-start;
+    }
+    .Contact__extra--text svg{
+        flex-shrink: 0;
+    }
+    .Contact__image{
+        display: none;
+    }
+    .Contact__form{
+        width: 100%;
+        min-height: auto;
+        padding: 20px 16px;
+        border-radius: 12px;
+    }
+    .Contact__form:hover{
+        transform: none;
+    }
+    .Contact__header--form{
+        font-size: 25px;
+        line-height: 32px;
+        margin-top: 0;
+    }
+    .Contact__form label{
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+    .Contact__input{
+        width: 100%;
+        min-width: 0;
+        box-sizing: border-box;
+        font-size: 14px;
+    }
+    .Contact__input--message{
+        height: 100px;
+    }
+    .MuiButton-root.Contact__button--submit{
+        width: 100%;
+        min-height: 44px;
+        font-size: 14px;
+    }
+}
+@media (max-width: 360px){
+    .Contact{
+        padding: 20px 16px;
+        gap: 25px;
+    }
+    .Contact__header{
+        font-size: 30px;
+    }
+    .Contact__info{
+        padding: 18px 14px;
+    }
+    .Contact__mail p{
+        font-size: 13px;
+    }
+    .Contact__buttons--icons{
+        gap: 10px;
+    }
+    .Contact__form{
+        padding: 18px 14px;
+    }
+    .Contact__header--form{
+        font-size: 23px;
+    }
+}

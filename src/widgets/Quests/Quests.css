@@ -71,6 +71,7 @@
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
+    place-items: center
 }
 .Quests__empty{
     grid-column: 1 / -1;
@@ -87,4 +88,34 @@
 .Quests__empty p{
     font-family: var(--deafult-font);
     color: #475568;
+}
+
+/*Adaptation*/
+@media (max-width: 1000px){
+    .Quests{
+        padding: 65px 25px;
+    }
+    .Quests__container{
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 25px;
+    }
+    .Quests__search{
+        width: 100%;
+    }
+    .Quests__grid{
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+@media (max-width: 600px){
+    .Quests{
+        padding: 45px 18px;
+    }
+    .Quests__header{
+        font-size: 34px;
+    }
+    .Quests__grid{
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
 }

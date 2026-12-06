@@ -25,3 +25,49 @@
     font-size: 16px;
     text-transform: none;
 }
+
+/*Adaptation*/
+@media (max-width: 900px){
+    .Error{
+        padding: 20px 25px;
+        text-align: center;
+    }
+    .Error h1{
+        font-size: 42px;
+        margin-bottom: 20px;
+    }
+    .Error p{
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+}
+@media (max-width: 600px){
+    .Error{
+        padding: 20px;
+    }
+    .Error h1{
+        font-size: 32px;
+        margin-bottom: 16px;
+    }
+    .Error p{
+        font-size: 18px;
+        line-height: 1.5;
+        margin-bottom: 20px;
+    }
+    .MuiButton-root.Error__button{
+        font-size: 15px;
+        min-height: 44px;
+        padding: 10px 20px;
+    }
+}
+@media (max-width: 360px){
+    .Error{
+        padding: 16px;
+    }
+    .Error h1{
+        font-size: 27px;
+    }
+    .Error p{
+        font-size: 16px;
+    }
+}

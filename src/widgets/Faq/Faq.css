@@ -122,3 +122,30 @@
         transform: translateY(0);
     }
 }
+
+/*Adaptation*/
+@media (max-width: 900px){
+    .Faq{
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 70px 25px;
+    }
+    .Faq__header{
+        font-size: 36px;
+    }
+}
+@media (max-width: 500px){
+    .Faq{
+        padding: 55px 18px;
+    }
+    .Faq__header{
+        font-size: 30px;
+    }
+    .Faq__question{
+        font-size: 14px;
+        padding: 16px;
+    }
+    .Faq__answer{
+        padding: 0 16px 16px;
+    }
+}
