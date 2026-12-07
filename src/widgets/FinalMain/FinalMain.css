@@ -1,0 +1,152 @@
+.FinalMain{
+    display: flex;
+    position: relative;
+    max-width: 850px;
+    height: 350px;
+    margin: var(--auto-margin);
+    overflow: hidden;
+}
+.FinalMain__main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    z-index: 2;
+    gap: 10px;
+}
+.FinalMain__header{
+    font-family: var(--deafult-font);
+    font-weight: 700;
+    font-size: 42px;
+    color: var(--chart-3);
+    line-height: 50px;
+    text-align: left;
+    width: 320px;
+    line-height: 40px;
+}
+.FinalMain__about{
+    font-family: var(--deafult-font);
+    font-weight: 500;
+    font-size: 24px;
+    color: #62748e;
+    text-align: left;
+    width: 280px;
+}
+.FinalMain__main svg{
+    position: absolute;
+    height: 50px;
+    left: -2px;
+    bottom: 40px;
+    width: 320px;
+    color: #ff000070;
+}
+.FinalMain__image{
+    position: absolute;
+    right: -70px;
+    bottom: -50px;
+    z-index: 1;
+}
+.FinalMain__img{
+    height: 440px;
+    opacity: 0.8;
+}
+
+/*Adaptation*/
+@media (max-width: 900px){
+    .FinalMain{
+        max-width: 700px;
+        height: 320px;
+        margin: 0 25px;
+    }
+    .FinalMain__header{
+        font-size: 36px;
+        line-height: 42px;
+        width: 290px;
+    }
+    .FinalMain__about{
+        font-size: 20px;
+        line-height: 27px;
+        width: 250px;
+    }
+    .FinalMain__main svg{
+        width: 280px;
+        height: 45px;
+        bottom: 35px;
+    }
+    .FinalMain__image{
+        right: -90px;
+        bottom: -40px;
+    }
+    .FinalMain__img{
+        height: 390px;
+    }
+}
+@media (max-width: 600px){
+    .FinalMain{
+        width: 100%;
+        max-width: 100%;
+        height: 280px;
+        margin: 0;
+        padding: 0 20px;
+        box-sizing: border-box;
+    }
+    .FinalMain__main{
+        gap: 12px;
+        width: 65%;
+    }
+    .FinalMain__header{
+        width: 100%;
+        font-size: 29px;
+        line-height: 35px;
+    }
+    .FinalMain__about{
+        width: 100%;
+        font-size: 16px;
+        line-height: 23px;
+    }
+    .FinalMain__main svg{
+        width: 210px;
+        height: 35px;
+        left: 18px;
+        bottom: 30px;
+    }
+    .FinalMain__image{
+        right: -85px;
+        bottom: -25px;
+    }
+    .FinalMain__img{
+        height: 300px;
+        opacity: 0.65;
+    }
+}
+@media (max-width: 380px){
+    .FinalMain{
+        height: 250px;
+        padding: 0 16px;
+    }
+    .FinalMain__main{
+        width: 68%;
+    }
+    .FinalMain__header{
+        font-size: 25px;
+        line-height: 31px;
+    }
+    .FinalMain__about{
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .FinalMain__main svg{
+        width: 180px;
+        height: 30px;
+        left: 14px;
+        bottom: 25px;
+    }
+    .FinalMain__image{
+        right: -100px;
+        bottom: -20px;
+    }
+    .FinalMain__img{
+        height: 260px;
+        opacity: 0.55;
+    }
+}
