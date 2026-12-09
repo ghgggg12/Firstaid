@@ -126,7 +126,7 @@
 .Contact__image{
     position: absolute;
     right: 120px;
-    top: -109px;
+    top: -129px;
 }
 .Contact__form, .Contact__form label{
     display: flex;
@@ -134,7 +134,7 @@
 }
 .Contact__form{
     width: 600px;
-    height: 400px;
+    height: 420px;
     padding: 24px;
     align-self: flex-end;
     border: 1px solid #d3e3f8;
@@ -184,6 +184,12 @@
     border-radius: 16px;
     margin-top: 10px;
     background-image: var(--grad-1);
+}
+.Contact__result{
+    margin-top: 5px;
+    font-family: var(--deafult-font);
+    font-size: 12px;
+    color: #475568;
 }
 
 /*Adaptation*/
