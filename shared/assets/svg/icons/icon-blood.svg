@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 64 64">
+  <defs>
+    <style>
+      .cls-1{fill:none;stroke:#ff1726;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}
+    </style>
+  </defs>
+  <title>icon-foreign-body-wound.svg</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path d="M32 10.647 C24.882 21.324 17.765 28.441 17.765 39.118 C17.765 46.98 24.138 53.353 32 53.353 C39.862 53.353 46.235 46.98 46.235 39.118 C46.235 28.441 39.118 21.324 32 10.647 Z" class="cls-1"/>
+  </g>
+</svg>
