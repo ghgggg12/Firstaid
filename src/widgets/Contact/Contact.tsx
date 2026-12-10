@@ -91,7 +91,7 @@ export const Contact = () => {
             </div>
             <div className='Contact__mail'>
               <p>Наша почта</p>
-              <p>hello@firstaid.ru</p>
+              <p>help@first-aid.site</p>
             </div>
           </div>
           <div className='Contact__line' />
