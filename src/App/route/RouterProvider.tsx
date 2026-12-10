@@ -66,6 +66,6 @@ export const Routes = createBrowserRouter(
     },
   ],
   {
-    basename: '/Firstaid/',
+    basename: '/',
   }
 );
