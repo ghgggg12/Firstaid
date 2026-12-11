@@ -60,17 +60,14 @@ export const Footer = () => {
                 </section>
                 <section className='Footer__newsletter Footer__section'>
                     <h1 className='Footer__header--newsletter Footer__headers'>
-                        Будьте в курсе важных навыков
+                        Просмотрите нашу базу знаний
                     </h1>
                     <p className='Footer__about--newsletter'>
-                        Получайте практические советы и разборы ситуаций по первой помощи.
+                        Просмотрите базу знаний в которой есть важная информация о первой помощи.
                     </p>
-                    <form className='Footer__buttons--newsletter'>
-                        <input className='Footer__input' required type='email' placeholder='Ваша почта' />
-                        <Button type="submit" className='Footer__button' variant="contained">Получить</Button>
-                    </form>
+                    <Button className='Footer__button' component={Link} to='/material' variant='contained'>Просмотреть</Button>
                     <p className='Footer__extra--newsletter'>
-                        Никакого спама, только нужная информация.
+                        Только нужная информация.
                     </p>
                 </section>
             </Flex>
