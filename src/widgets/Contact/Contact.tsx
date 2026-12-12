@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import mailIcon from '@shared/assets/images/icons/email-icon.png';
-import maxIcon from '@shared/assets/images/icons/max-icon.png';
+import tgIcon from '@shared/assets/images/icons/tg-icon.png';
 import vkIcon from '@shared/assets/images/icons/vk-icon.png';
 import cat from '@shared/assets/images/items/cat.png';
 import { Icons } from '@shared/assets/svg/index';
@@ -98,10 +98,10 @@ export const Contact = () => {
           <div className='Contact__social'>
             <p>Мы в соцсетях</p>
             <div className='Contact__buttons--icons'>
-              <a className='Contact__button--social' href=''>
-                <img src={maxIcon} alt='max' />
+              <a className='Contact__button--social' target='_blank' href='https://t.me/firstaidall'>
+                <img src={tgIcon} alt='tg' />
               </a>
-              <a className='Contact__button--social' href=''>
+              <a className='Contact__button--social' target='_blank' href='https://vk.ru/allfirstaid'>
                 <img src={vkIcon} alt='vk' />
               </a>
             </div>
